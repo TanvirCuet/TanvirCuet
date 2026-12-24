@@ -9,10 +9,10 @@ I build AI and low-cost sensing hardware for heart, dental and infection diagnos
 📧 u2111019@student.cuet.ac.bd
 
 ## What I work on
-- **Dental X-rays:** automated segmentation of panoramic X-rays (OPG) with dentist-annotated images, in progress. First-author ICCIT 2025 paper: fine-tuning OpenCLIP and PubMedCLIP raised test accuracy from 37% to 74.5% and from 41% to 73%.
+- **Dental X-rays:** automated segmentation of panoramic X-rays (OPG) with dentist-annotated images, in progress. First-author ICCIT 2025 paper: fine-tuning OpenCLIP and PubMedCLIP raised accuracy from 36.11% to 79.43% and from 51.94% to 79.77% ([IEEE Xplore](https://ieeexplore.ieee.org/document/11491593/)).
 - **ECG:** first-author iCONEECT 2026 paper on Brugada syndrome detection from 12-lead ECG, tested one held-out patient at a time (AUROC 0.846, 363 patients).
 - **Heart sounds:** thesis on deep learning for valvular heart disease from phonocardiograms, plus a low-cost ESP32 digital stethoscope that streams over WiFi to an Android app.
-- **Clinical microbiology:** two antimicrobial resistance projects, an audit of antifungal susceptibility criteria and an analysis of a resistance dataset. Code stays private until the papers are submitted.
+- **Computational microbiology:** currently working on data analysis for antimicrobial resistance.
 
 ## Tools
 Python · PyTorch · MATLAB · learning embedded C/C++, TinyML and KiCad
